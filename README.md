@@ -1,69 +1,74 @@
-# Домашнее задание к занятию "`Введение в Terraform" - Кобалия Иосиф`
+# Домашнее задание к занятию "`Основы Terraform. Yandex Cloud" - Кобалия Иосиф`
 
 ---
 
 ### Задание 1
 
-1. Скачал зависимости с помощью terraform init 
+В файле providers.tf убрана точка в названии файла authorized_key.json.
 
-   ![img1.png](https://github.com/urod2002/tf1/blob/main/img/img1.png?raw=true)
+Исправил ошибки в блоке resource файла main.tf:
 
-2. Чувствительную информацию допустимо сохранить в personal.auto.tfvars
+```
+ platform_id = "standard-v3"
+  resources {
+    cores         = 2
+    memory        = 1
+    core_fraction = 20
+  }
+```
 
-3. "result": "PyRHLhs3lEn4CqVe"
+Благодаря параметру preemptible = true машина будет стоить гораздо дешевле, также это минимизирует затраты, если забыть её выключить т.к. она выключится сама.
 
-4. Первая ошибка говорит о том, что у ресурса помимо типа должно быть и имя. Вторая ошибка говорит о том, что имя ресурса не может начинаться с цифры.
+Параметр core_fraction=5 в процессе обучения никак не пригодится т.к. минимальное допустимое значение - 20. Это доля выделенного CPU, данный параметр также снижает стоимость машины.
 
-   ![img2.png](https://github.com/urod2002/tf1/blob/main/img/img2.png?raw=true)
+img 1
 
-   После повторного terraform apply я получил ещё две ошибки, указывающие на то, что ресурсы, на которые есть ссылки в других ресурсах, не задекларированы в main.tf. Это происходит из-за того, что имена в ссылках и фактические имена ресурсов расходятся.
+img 2
 
-   ![img3.png](https://github.com/urod2002/tf1/blob/main/img/img3.png?raw=true)
 
-5. Исправленный код:
 
-   ```
-   resource "docker_image" "nginx" {
-     name         = "nginx:latest"
-     keep_locally = true
-   }
-   
-   resource "docker_container" "nginx" {
-     image = docker_image.nginx.image_id
-     name  = "example_${random_password.random_string.result}"
-   
-     ports {
-       internal = 80
-       external = 9090
-     }
-   ```
+### Задание 2
 
-   ![img4.png](https://github.com/urod2002/tf1/blob/main/img/img4.png?raw=true)
-   ![img5.png](https://github.com/urod2002/tf1/blob/main/img/img5.png?raw=true)
-   ![img6.png](https://github.com/urod2002/tf1/blob/main/img/img6.png?raw=true)
+img3-img6
 
-6. Ключ -auto-approve позволяет применить изменения без подтверждения плана выполнения через yes. То есть можно случайно удалить или пересоздать ресурсы, открыть ненужные порты, изменить права доступа или workspace.
-   Но этот ключ может быть полезен для автоматизации развёртывания инфраструктуры без участия человека.
 
-   ![img7.png](https://github.com/urod2002/tf1/blob/main/img/img7.png?raw=true)
-   ![img8.png](https://github.com/urod2002/tf1/blob/main/img/img8.png?raw=true)
 
-7. Ресурсы удалены с помощью terraform destroy. Содержимое terraform.tfstate:
+### Задание 3
 
-   ```
-   {
-     "version": 4,
-     "terraform_version": "1.17.3",
-     "serial": 11,
-     "lineage": "a3926f51-0b9d-47a6-b728-e276f2dbafd2",
-     "outputs": {},
-     "resources": [],
-     "check_results": null
-   }
-   ```
+Зона b на момент выполнения работы оказалось недоступна, так что пришлось использовать зону d, пересоздав ресурс.
 
-   
+img7
 
-8. Образ не был удалён из-за параметра keep_locally = true. Судя по документации:
+img8
 
-   > `keep_locally` (Boolean) If true, then the Docker image won't be deleted on destroy operation. If this is false, it will delete the image from the docker local storage on destroy operation.
+
+
+### Задание 4
+
+Это задание выполнял позже, облако дало другие айпи
+
+db - 153.51.175.229
+
+web - 84.201.131.106
+
+img9
+
+img10
+
+
+
+### Задание 5
+
+img11-13
+
+
+
+### Задание 6
+
+Финальные файлы добавил в репозиторий.
+
+img14
+
+img15
+
+img 16

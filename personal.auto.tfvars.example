@@ -1,0 +1,11 @@
+cloud_id = "CLOUD_ID"
+
+folder_id = "FOLDER_ID"
+
+# vms_ssh_root_key = "ssh-ed25519 AAAAC3NzaC1"
+
+metadata = {
+  serial-port-enable = "1"
+  ssh-keys           = "ubuntu:ssh-ed25519 AAAAC3NzaC1"
+
+}
