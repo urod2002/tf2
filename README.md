@@ -21,25 +21,29 @@
 
 Параметр core_fraction=5 в процессе обучения никак не пригодится т.к. минимальное допустимое значение - 20. Это доля выделенного CPU, данный параметр также снижает стоимость машины.
 
-img 1
+![img1.png](https://github.com/urod2002/tf2/blob/main/img/img1.png?raw=true)
 
-img 2
+![img2.png](https://github.com/urod2002/tf2/blob/main/img/img2.png?raw=true)
 
 
 
 ### Задание 2
 
-img3-img6
+![img3.png](https://github.com/urod2002/tf2/blob/main/img/img3.png?raw=true)
 
+![img4.png](https://github.com/urod2002/tf2/blob/main/img/img4.png?raw=true)
 
+![img5.png](https://github.com/urod2002/tf2/blob/main/img/img5.png?raw=true)
+
+![img6.png](https://github.com/urod2002/tf2/blob/main/img/img6.png?raw=true)
 
 ### Задание 3
 
 Зона b на момент выполнения работы оказалось недоступна, так что пришлось использовать зону d, пересоздав ресурс.
 
-img7
+![img7.png](https://github.com/urod2002/tf2/blob/main/img/img7.png?raw=true)
 
-img8
+![img8.png](https://github.com/urod2002/tf2/blob/main/img/img8.png?raw=true)
 
 
 
@@ -51,15 +55,19 @@ db - 153.51.175.229
 
 web - 84.201.131.106
 
-img9
+![img9.png](https://github.com/urod2002/tf2/blob/main/img/img9.png?raw=true)
 
-img10
+![img10.png](https://github.com/urod2002/tf2/blob/main/img/img10.png?raw=true)
 
 
 
 ### Задание 5
 
-img11-13
+![img11.png](https://github.com/urod2002/tf2/blob/main/img/img11.png?raw=true)
+
+![img12.png](https://github.com/urod2002/tf2/blob/main/img/img12.png?raw=true)
+
+![img13.png](https://github.com/urod2002/tf2/blob/main/img/img13.png?raw=true)
 
 
 
@@ -67,8 +75,10 @@ img11-13
 
 Финальные файлы добавил в репозиторий.
 
-img14
+![img14.png](https://github.com/urod2002/tf2/blob/main/img/img14.png?raw=true)
 
-img15
+![img15.png](https://github.com/urod2002/tf2/blob/main/img/img15.png?raw=true)
 
-img 16
+![img16.png](https://github.com/urod2002/tf2/blob/main/img/img16.png?raw=true)
+
+![img17.png](https://github.com/urod2002/tf2/blob/main/img/img17.png?raw=true)
